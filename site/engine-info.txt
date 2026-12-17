@@ -1,0 +1,19 @@
+حرکت‌نما — اطلاعات موتور
+
+موتور رابط: https://huggingface.co/spaces/wangfuyun/AnimateLCM-SVD
+صفحه مدل: https://huggingface.co/wangfuyun/AnimateLCM-SVD-xt
+کد اصلی پروژه: https://github.com/G-U-N/AnimateLCM
+
+روش اجرا:
+- ورودی تصویر
+- مدل AnimateLCM-SVD-xt-1.1
+- دقت FP16
+- CPU offload برای کاهش مصرف حافظه
+- تعداد گام پیش‌فرض: 4
+- تعداد فریم خروجی: 25
+- خروجی MP4
+
+محدودیت:
+این پروژه رابط وب سفارشی برای Space اصلی است. محاسبات مدل روی زیرساخت Hugging Face انجام می‌شود و سهمیه ZeroGPU، صف انتظار و در دسترس بودن Space تحت کنترل Hugging Face است. این وب‌سایت GPU اختصاصی یا سهمیه نامحدود ایجاد نمی‌کند.
+
+برای استفاده مستقل از موتور، نشانی Space بالا را باز کنید.
