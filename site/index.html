@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b16">
+  <meta name="description" content="ساخت ویدیوی کوتاه از تصویر با موتور AnimateLCM-SVD">
+  <title>حرکت‌نما | تبدیل تصویر به ویدیو</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="حرکت‌نما">
+      <span class="brand-mark">حر</span>
+      <span>حرکت‌نما</span>
+    </a>
+    <div class="topbar-right">
+      <span class="engine-indicator"><i></i> موتور متصل به Hugging Face</span>
+      <a class="source-link" href="https://huggingface.co/spaces/wangfuyun/AnimateLCM-SVD" target="_blank" rel="noopener">صفحهٔ اصلی موتور ↗</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> IMAGE TO VIDEO · ANIMATELCM-SVD</div>
+      <h1>به تصویرت، <span>حرکت بده.</span></h1>
+      <p class="hero-copy">یک تصویر وارد کن و با مدل AnimateLCM-SVD آن را به یک ویدیوی کوتاه تبدیل کن.</p>
+      <div class="feature-row">
+        <span><b>۴</b> گام تولید پیش‌فرض</span>
+        <span class="feature-dot"></span>
+        <span>خروجی MP4</span>
+        <span class="feature-dot"></span>
+        <span>بدون نیاز به نوشتن پرامپت</span>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="workspace-heading">
+        <div>
+          <div class="section-kicker">WORKSPACE / 01</div>
+          <h2>ساخت ویدیو</h2>
+          <p>فرم اصلی مدل در کادر زیر اجرا می‌شود.</p>
+        </div>
+        <a class="open-engine" href="https://huggingface.co/spaces/wangfuyun/AnimateLCM-SVD" target="_blank" rel="noopener">
+          باز کردن مستقل موتور <span>↗</span>
+        </a>
+      </div>
+
+      <div class="engine-frame-wrap">
+        <div class="frame-topline">
+          <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+          <span class="frame-caption">ANIMATELCM-SVD / LIVE ENGINE</span>
+          <span id="frame-status" class="frame-status">در حال بارگذاری رابط موتور…</span>
+        </div>
+        <iframe
+          id="engine-frame"
+          title="موتور تولید ویدیوی AnimateLCM-SVD"
+          src="https://wangfuyun-animatelcm-svd.hf.space/?__theme=dark"
+          loading="eager"
+          allow="clipboard-read; clipboard-write"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+
+      <div class="notice">
+        <span class="notice-icon">i</span>
+        <div>
+          <strong>دربارهٔ محدودیت اجرا</strong>
+          <p>پردازش ویدیو روی ZeroGPU فضای اصلی Hugging Face انجام می‌شود؛ بنابراین صف انتظار و سهمیهٔ روزانهٔ آن سرویس همچنان برقرار است. این سایت محدودیت‌های موتور اصلی را حذف نمی‌کند.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section">
+      <div class="section-kicker">QUICK GUIDE / 02</div>
+      <h2>روش استفاده</h2>
+      <div class="steps">
+        <article class="step-card"><span>01</span><div><h3>تصویر را بارگذاری کن</h3><p>در فرم موتور، عکس موردنظرت را انتخاب کن.</p></div></article>
+        <article class="step-card"><span>02</span><div><h3>حرکت را تنظیم کن</h3><p>در صورت نیاز، گزینه‌های پیشرفته مثل شدت حرکت و تعداد فریم را تغییر بده.</p></div></article>
+        <article class="step-card"><span>03</span><div><h3>ویدیو را دریافت کن</h3><p>پس از پایان پردازش، پیش‌نمایش و فایل MP4 را از خود موتور بگیر.</p></div></article>
+      </div>
+    </section>
+
+    <footer>
+      <span>حرکت‌نما</span>
+      <span>موتور: AnimateLCM-SVD · مدل اصلی و پردازش متعلق به Hugging Face</span>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
